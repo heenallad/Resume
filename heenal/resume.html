@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+    color: white;
+    text-align: center;
+    padding: 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 200;
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 1rem;
+    max-width: 1500px;
+    margin: 1rem auto;
+    padding: 0 1rem;
+}
+
+#summary,
+#experience,
+#education,
+#skills {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    transition: transform 0.3s ease;
+    max-width: 100%;
+}
+
+.resume-grid section:hover {
+    transform: translateY(-5px);
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: #1e3a8a;
+    border-bottom: 3px solid #0ea5e9;
+    padding-bottom: 0.5rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f1f5f9;
+    margin: 0.5rem 0;
+    padding: 0.75rem;
+    border-left: 4px solid #0ea5e9;
+    border-radius: 0 8px 8px 0;
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>HEENAL PRAFULKUMAR LAD</h1>
+        <p>Web Developer | Designer </p>
+        <p>Email: heenallad@gmail.com | Phone: +91-8306293374</p>
+    </header>
+    <div class="resume-grid">
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>Passionate web developer with experience in HTML,CSS,PHP & Javascipt. Skilled in creating responsive
+                websites and user-friendly design. </p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <h3>IT Executive - Gandhi Group of Industries (Geelon Industries)</h3>
+            <p>May 2025 - Aug 2025</p>
+            <ul>
+                <li>Developed responsive software using HTML,CSS and PHP.</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p>Bachelor of Computer Science - Savitribai Phule Pune University(2022 - 2025)</p>
+            <p>Master in Computer Application - Sardar Patel University(2025 - present)</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 , CSS3 , PHP , Javascipt , Java , .NET , Python</li>
+                <li>Responsive Design</li>
+                <li>GitHub - https://github.com/heenallad</li>
+            </ul>
+        </section>
+    </div>
+</body>
+
+</html>
